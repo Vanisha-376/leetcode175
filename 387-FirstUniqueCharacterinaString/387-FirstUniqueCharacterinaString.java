@@ -1,9 +1,9 @@
-// Last updated: 12/11/2026, 10:16:06 AM
+// Last updated: 12/11/2026, 10:16:26 AM
 1class Solution {
 2    public int firstUniqChar(String s) {
 3       Map<Character,Integer> map =new HashMap<>();
-4       char ch[]=s.toCharArray();
-5       for(char c:ch){
+4      
+5       for(char c:s.toCharArray()){
 6        map.put(c,map.getOrDefault(c,0)+1);
 7       }
 8       for(int i=0;i<s.length();i++){
