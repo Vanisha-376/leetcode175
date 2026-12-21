@@ -1,4 +1,4 @@
-// Last updated: 12/21/2026, 9:49:40 AM
+// Last updated: 12/21/2026, 9:51:09 AM
 1class Solution {
 2    public int[][] construct2DArray(int[] original, int m, int n) {
 3        int arr[][]=new int[m][n];
